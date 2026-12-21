@@ -80,9 +80,9 @@ export default function Features() {
           {features.map((feature) => (
             <div
               key={feature.title}
-              className="group p-6 rounded-2xl border border-gray-100 hover:border-gray-200 hover:shadow-sm transition-all"
+              className="group p-6  border border-gray-100 hover:border-gray-200 hover:shadow-sm transition-all"
             >
-              <div className="w-10 h-10 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center mb-4 group-hover:bg-blue-100 transition-colors">
+              <div className="w-10 h-10  bg-blue-50 text-blue-600 flex items-center justify-center mb-4 group-hover:bg-blue-100 transition-colors">
                 {feature.icon}
               </div>
               <h3 className="text-base font-semibold text-gray-900 mb-2">

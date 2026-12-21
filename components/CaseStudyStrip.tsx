@@ -2,20 +2,13 @@ import Image from "next/image";
 import Link from "next/link";
 
 interface CaseStudyStripProps {
-  /** The big number we lead with — universal-operator units (hours / records / etc.). */
   bigNumber: string;
-  /** Short caption under the big number. */
   bigCaption: string;
-  /** Customer name. */
   customer: string;
-  /** One-paragraph story under the headline. */
   story: string;
-  /** Optional quote from the operator. */
   quote?: { text: string; attribution: string };
-  /** Photo src (under /public). */
   photoSrc: string;
   photoAlt: string;
-  /** Where the "Read the full study" link goes. */
   href: string;
 }
 
@@ -34,7 +27,7 @@ export default function CaseStudyStrip({
       <div className="max-w-6xl mx-auto px-6">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
           {/* Photo */}
-          <div className="relative aspect-[5/4] rounded-2xl overflow-hidden bg-gray-100 order-2 lg:order-1">
+          <div className="relative aspect-[5/4] overflow-hidden bg-gray-100 order-2 lg:order-1">
             <Image
               src={photoSrc}
               alt={photoAlt}

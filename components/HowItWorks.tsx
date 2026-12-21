@@ -35,7 +35,7 @@ export default function HowItWorks() {
       <div className="max-w-6xl mx-auto px-6">
         <div className="max-w-3xl mb-12">
           <p className="text-xs font-semibold text-blue-700 tracking-widest uppercase mb-3">
-            The Altiora method
+            The BizOps method
           </p>
           <h2 className="text-2xl sm:text-3xl font-semibold text-gray-900 tracking-tight leading-tight font-[family-name:var(--font-display)]">
             We digitise an ops business in{" "}
@@ -51,11 +51,11 @@ export default function HowItWorks() {
           {steps.map((step) => (
             <div
               key={step.number}
-              className="relative p-5 sm:p-6 rounded-2xl bg-white border border-gray-200/80 hover:border-gray-300 hover:shadow-sm transition-all"
+              className="relative p-5 sm:p-6 bg-white border border-gray-200/80 hover:border-gray-300 hover:shadow-sm transition-all"
             >
               <div className="flex items-center gap-3 mb-4">
                 <span className="text-3xl font-semibold text-gray-200 tabular-nums font-[family-name:var(--font-display)]">{step.number}</span>
-                <div className="w-8 h-8 rounded-[10px] bg-blue-50 text-blue-700 flex items-center justify-center">
+                <div className="w-8 h-8 bg-blue-50 text-blue-700 flex items-center justify-center">
                   {step.icon}
                 </div>
               </div>

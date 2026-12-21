@@ -5,7 +5,7 @@ import Features from "@/components/Features";
 import Footer from "@/components/Footer";
 
 export const metadata = {
-  title: "Features — FarmIQ by Altiora",
+  title: "Features — FarmIQ by BizOps",
   description:
     "Explore FarmIQ features: farm blocks, SOPs, weekly scheduling, compliance, production planning, labor & payroll.",
 };

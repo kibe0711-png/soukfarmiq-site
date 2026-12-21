@@ -3,9 +3,9 @@ import Footer from "@/components/Footer";
 import AboutContent from "@/components/AboutContent";
 
 export const metadata = {
-  title: "About Altiora — Company Information",
+  title: "About BizOps — Company Information",
   description:
-    "Altiora builds custom operations systems for sectors generic ERPs ignore. Learn about our story, strategy, and team.",
+    "BizOps builds custom operations systems for sectors generic ERPs ignore. Learn about our story, strategy, and team.",
 };
 
 export default function AboutPage() {

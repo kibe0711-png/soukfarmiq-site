@@ -1,4 +1,4 @@
-const WA_LINK = "https://wa.me/447522196521?text=Hi%20Altiora%2C%20I%27d%20like%20to%20book%20a%20consultation%20for%20my%20farm.";
+const WA_LINK = "https://wa.me/447522196521?text=Hi%20BizOps%2C%20I%27d%20like%20to%20book%20a%20consultation%20for%20my%20farm.";
 
 const steps = [
   {

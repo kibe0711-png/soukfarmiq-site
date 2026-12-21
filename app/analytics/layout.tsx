@@ -3,7 +3,7 @@ import { redirect } from "next/navigation";
 import Sidebar from "@/components/analytics/Sidebar";
 
 export const metadata = {
-  title: "Analytics | FarmIQ by Altiora",
+  title: "Analytics | FarmIQ by BizOps",
 };
 
 export default async function AnalyticsLayout({

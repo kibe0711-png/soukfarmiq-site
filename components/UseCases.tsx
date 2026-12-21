@@ -53,7 +53,7 @@ export default function UseCases() {
           {buyerProfiles.map((p) => (
             <div
               key={p.headline}
-              className={`p-5 sm:p-6 rounded-2xl border ${p.accent}`}
+              className={`p-5 sm:p-6  border ${p.accent}`}
             >
               <div className={`${p.iconColor} mb-3`}>{p.icon}</div>
               <h3 className="text-base font-semibold text-gray-900 mb-2 leading-snug font-[family-name:var(--font-display)]">

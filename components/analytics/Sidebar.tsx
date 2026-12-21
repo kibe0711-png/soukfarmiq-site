@@ -58,8 +58,8 @@ export default function Sidebar({ user }: SidebarProps) {
       <div className="px-5 py-5 border-b border-slate-700">
         <div className="flex items-center gap-3">
           <Image
-            src="/altiora-logo.png"
-            alt="Altiora"
+            src="/bizops-logo.jpg"
+            alt="BizOps"
             width={28}
             height={28}
             className="rounded"

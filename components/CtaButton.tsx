@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 const BOOK_HREF = "/book";
-const WA_LINK = "https://wa.me/447522196521?text=Hi%20Altiora%2C%20I%27d%20like%20to%20book%20a%20discovery%20call.";
+const WA_LINK = "https://wa.me/447522196521?text=Hi%20BizOps%2C%20I%27d%20like%20to%20book%20a%20discovery%20call.";
 
 type Variant = "primary" | "secondary" | "tertiary";
 
@@ -27,7 +27,7 @@ export default function CtaButton({
   variant = "primary",
   external,
 }: CtaButtonProps) {
-  const cls = `inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold rounded-[10px] transition-all ${VARIANT_CLS[variant]}`;
+  const cls = `inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold transition-all ${VARIANT_CLS[variant]}`;
   if (external) {
     return (
       <a href={href} target="_blank" rel="noopener noreferrer" className={cls}>

@@ -14,14 +14,14 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "FarmIQ by Altiora — Farm Operations Intelligence",
+  title: "FarmIQ by BizOps — Farm Operations Intelligence",
   description:
-    "FarmIQ by Altiora. Complete ERP for modern agricultural enterprises — scheduling, compliance, harvest forecasting, labor & payroll.",
+    "FarmIQ by BizOps. Complete ERP for modern agricultural enterprises — scheduling, compliance, harvest forecasting, labor & payroll.",
   verification: {
     google: "5decQpbLQcBWY_rkXW5nBOihc5fj37-UIuKm31eeb7o",
   },
   openGraph: {
-    title: "FarmIQ by Altiora — Farm Operations Intelligence",
+    title: "FarmIQ by BizOps — Farm Operations Intelligence",
     description:
       "From planning to harvest — one platform for East African agricultural enterprises.",
     type: "website",

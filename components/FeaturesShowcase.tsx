@@ -74,7 +74,7 @@ function weekColor(weeks: number, maxWeek: number) {
 /* ── Section 1: Farm Blocks ── */
 function FarmBlocksPreview() {
   return (
-    <div className="bg-white rounded-lg border border-gray-200 shadow-sm overflow-hidden">
+    <div className="bg-white  border border-gray-200 shadow-sm overflow-hidden">
       <div className="flex items-center justify-between p-4 border-b border-gray-100">
         <h3 className="text-sm font-medium text-gray-900">
           Uploaded Phases
@@ -141,13 +141,13 @@ function SopTabsPreview() {
   const [tab, setTab] = useState<"labor" | "nutri">("labor");
 
   return (
-    <div className="bg-white rounded-lg border border-gray-200 shadow-sm overflow-hidden">
+    <div className="bg-white  border border-gray-200 shadow-sm overflow-hidden">
       <div className="flex items-center justify-between p-4 border-b border-gray-100">
         <div>
           <h3 className="text-sm font-medium text-gray-900">SOP Preview</h3>
           <p className="text-xs text-gray-400 mt-0.5">French Beans &mdash; Example data</p>
         </div>
-        <div className="flex rounded-lg border border-gray-200 overflow-hidden">
+        <div className="flex  border border-gray-200 overflow-hidden">
           <button
             onClick={() => setTab("labor")}
             className={`px-3 py-1.5 text-xs font-medium transition-colors ${
@@ -268,7 +268,7 @@ function GanttPreview() {
   return (
     <div className="space-y-3">
       {/* Tab switcher */}
-      <div className="flex rounded-lg border border-gray-200 overflow-hidden w-fit">
+      <div className="flex  border border-gray-200 overflow-hidden w-fit">
         <button
           onClick={() => setTab("labor")}
           className={`px-4 py-2 text-sm font-medium transition-colors ${
@@ -288,7 +288,7 @@ function GanttPreview() {
       </div>
 
       {/* Summary bar */}
-      <div className={`${accent.summaryBg} border rounded-lg px-5 py-4`}>
+      <div className={`${accent.summaryBg} border  px-5 py-4`}>
         <div className="flex items-center justify-between mb-3">
           <span className={`${accent.summaryTitle} font-medium text-base`}>{totalLabel}</span>
           <span className={`text-2xl font-bold ${accent.summaryTotal}`}>{grandTotal.toFixed(1)}</span>
@@ -306,7 +306,7 @@ function GanttPreview() {
       </div>
 
       {/* Grid */}
-      <div className="bg-white rounded-lg border border-gray-200 shadow-sm overflow-hidden">
+      <div className="bg-white  border border-gray-200 shadow-sm overflow-hidden">
         <div className="overflow-x-auto">
           <table className="w-full text-sm border-collapse table-fixed">
             <thead>

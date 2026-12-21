@@ -94,7 +94,7 @@ export default function IndustryPageNav({
         {/* CTA button */}
         <Link
           href="/book"
-          className="hidden sm:inline-flex text-[13px] font-semibold text-white bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-[10px] transition-colors shrink-0"
+          className="hidden sm:inline-flex text-[13px] font-semibold text-white bg-blue-600 hover:bg-blue-700 px-4 py-2  transition-colors shrink-0"
         >
           Request a demo
         </Link>

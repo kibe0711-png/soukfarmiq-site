@@ -4,8 +4,8 @@ import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
 
 export const metadata = {
-  title: "Case studies — Altiora",
-  description: "Real customers running on Altiora-built systems.",
+  title: "Case studies — BizOps",
+  description: "Real customers running on BizOps-built systems.",
 };
 
 const studies = [
@@ -43,7 +43,7 @@ export default function CaseStudiesIndex() {
               Real operations. Real numbers.
             </h1>
             <p className="mt-5 text-lg text-gray-500 leading-relaxed">
-              Two operators live on Altiora today. The numbers below are pulled live from the
+              Two operators live on BizOps today. The numbers below are pulled live from the
               database that runs their operation.
             </p>
           </div>
@@ -55,7 +55,7 @@ export default function CaseStudiesIndex() {
             <Link
               key={s.href}
               href={s.href}
-              className="group bg-white border border-gray-200 rounded-3xl overflow-hidden hover:border-blue-300 hover:shadow-md transition-all flex flex-col"
+              className="group bg-white border border-gray-200  overflow-hidden hover:border-blue-300 hover:shadow-md transition-all flex flex-col"
             >
               <div className="relative aspect-[5/3] bg-gray-100">
                 <Image src={s.photo} alt={s.customer} fill className="object-cover" sizes="(max-width: 768px) 100vw, 50vw" />

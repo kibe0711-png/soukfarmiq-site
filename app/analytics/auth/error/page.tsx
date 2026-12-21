@@ -31,7 +31,7 @@ export default function AuthErrorPage() {
             href="/"
             className="inline-flex items-center justify-center px-6 py-3 text-sm font-medium text-white bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors"
           >
-            Back to Altiora Home
+            Back to BizOps Home
           </Link>
         </div>
       </div>

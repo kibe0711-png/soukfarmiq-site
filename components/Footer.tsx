@@ -5,14 +5,14 @@ export default function Footer() {
     <footer className="bg-gray-950 text-gray-400">
       <div className="max-w-6xl mx-auto px-6 py-10">
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
-          <div className="flex items-center">
+          <div className="flex items-center gap-2.5">
             <Image
-              src="/altiora-logo.png"
-              alt="Altiora"
-              width={90}
+              src="/bizops-logo.jpg"
+              alt="BizOps"
+              width={24}
               height={24}
-              className="h-6 w-auto brightness-0 invert"
             />
+            <span className="text-sm font-semibold text-white font-[family-name:var(--font-display)]">BizOps</span>
           </div>
           <div className="flex flex-wrap gap-x-8 gap-y-2 text-sm">
             <a href="#features" className="hover:text-white transition-colors">
@@ -32,7 +32,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-8 pt-8 border-t border-gray-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
-          <p>&copy; {new Date().getFullYear()} Altiora. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} BizOps. All rights reserved.</p>
           <p className="text-gray-500">
             Building software for East African SMEs
           </p>

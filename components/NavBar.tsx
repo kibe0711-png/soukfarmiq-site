@@ -5,50 +5,30 @@ import Image from "next/image";
 import Link from "next/link";
 
 const NAV_ITEMS: { href: string; label: string; hasMega?: boolean }[] = [
-  { href: "/method", label: "Method" },
-  { href: "/industries", label: "Industries", hasMega: true },
+  { href: "/services", label: "Services", hasMega: true },
   { href: "/product", label: "FarmIQ" },
   { href: "/case-studies", label: "Case studies" },
   { href: "/about", label: "About" },
 ];
 
-const INDUSTRY_COLUMNS = [
+const SERVICE_COLUMNS = [
   {
-    heading: "Services",
+    heading: "Primary",
     items: [
-      { label: "Professional services", href: "/industries/professional-services" },
-      { label: "Financial services", href: "/industries/financial-services" },
-      { label: "Public sector", href: "/industries/public-sector" },
-      { label: "Telecommunications", href: "/industries/telecommunications" },
+      { label: "Agribusiness", href: "/services/agribusiness" },
+      { label: "Agroprocessing", href: "/services/agribusiness" },
     ],
   },
   {
-    heading: "Consumer Industries",
+    heading: "Workforce",
     items: [
-      { label: "Agribusiness", href: "/industries/agribusiness" },
-      { label: "Consumer products", href: "/industries/consumer-products" },
-      { label: "Life sciences and healthcare", href: "/industries/life-sciences" },
-      { label: "Retail", href: "/industries/retail" },
-      { label: "Wholesale distribution", href: "/industries/wholesale-distribution" },
+      { label: "HR & workforce management", href: "/services/hr" },
     ],
   },
   {
     heading: "Manufacturing",
     items: [
-      { label: "Aerospace and defense", href: "/industries/aerospace-defense" },
-      { label: "Automotive", href: "/industries/automotive" },
-      { label: "High tech", href: "/industries/high-tech" },
-      { label: "Industrial manufacturing", href: "/industries/industrial-manufacturing" },
-      { label: "Mill products", href: "/industries/mill-products" },
-    ],
-  },
-  {
-    heading: "Energy and Natural Resources",
-    items: [
-      { label: "Chemicals", href: "/industries/chemicals" },
-      { label: "Mining", href: "/industries/mining" },
-      { label: "Oil, gas, and energy", href: "/industries/oil-gas-energy" },
-      { label: "Utilities", href: "/industries/utilities" },
+      { label: "Industrial manufacturing", href: "/services/manufacturing" },
     ],
   },
 ];
@@ -90,8 +70,11 @@ export default function NavBar() {
   return (
     <nav className="sticky top-0 z-50 bg-white/90 backdrop-blur-lg border-b border-gray-200/60">
       <div className="max-w-6xl mx-auto px-6 h-14 flex items-center justify-between">
-        <Link href="/" className="flex items-center">
-          <Image src="/altiora-logo.png" alt="Altiora" width={100} height={28} className="h-7 w-auto" />
+        <Link href="/" className="flex items-center gap-2.5">
+          <Image src="/bizops-icon.jpg" alt="BizOps" width={28} height={28} />
+          <span className="text-base font-semibold tracking-tight text-gray-900 font-[family-name:var(--font-display)]">
+            BizOps
+          </span>
         </Link>
         <div className="flex items-center gap-1 sm:gap-5">
           {NAV_ITEMS.map((item) =>
@@ -127,7 +110,7 @@ export default function NavBar() {
           )}
           <Link
             href="/book"
-            className="text-[13px] font-semibold text-white bg-gray-900 hover:bg-gray-800 px-4 py-2 rounded-[10px] transition-colors ml-2"
+            className="text-[13px] font-semibold text-white bg-gray-900 hover:bg-gray-800 px-4 py-2 transition-colors ml-2"
           >
             Book a call
           </Link>
@@ -141,9 +124,8 @@ export default function NavBar() {
           className="absolute top-full left-0 w-full bg-white border-b border-gray-200 shadow-lg shadow-gray-200/50 animate-mega-enter"
         >
           <div className="max-w-6xl mx-auto px-6 py-8">
-            {/* Top row: 4 columns */}
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-              {INDUSTRY_COLUMNS.map((col) => (
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {SERVICE_COLUMNS.map((col) => (
                 <div key={col.heading}>
                   <h3 className="text-xs font-semibold text-gray-900 uppercase tracking-wider mb-2 font-[family-name:var(--font-display)]">
                     {col.heading}
@@ -151,7 +133,7 @@ export default function NavBar() {
                   <hr className="border-gray-200 mb-3" />
                   <ul className="space-y-2">
                     {col.items.map((item) => (
-                      <li key={item.href}>
+                      <li key={item.label}>
                         <Link
                           href={item.href}
                           onClick={() => setMegaOpen(false)}
@@ -178,13 +160,6 @@ export default function NavBar() {
                   Let&apos;s talk — we build for any ops-heavy business.
                 </Link>
               </p>
-              <Link
-                href="/industries"
-                onClick={() => setMegaOpen(false)}
-                className="text-xs font-semibold text-gray-900 hover:text-blue-600 transition-colors"
-              >
-                View all industries →
-              </Link>
             </div>
           </div>
         </div>

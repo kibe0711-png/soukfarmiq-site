@@ -43,7 +43,7 @@ export default function AboutContent() {
           {/* Page title */}
           <div className="hidden sm:flex items-center gap-4 shrink-0">
             <div>
-              <p className="text-[10px] text-gray-400 leading-none">About Altiora</p>
+              <p className="text-[10px] text-gray-400 leading-none">About BizOps</p>
               <p className="text-sm font-semibold text-gray-900 font-[family-name:var(--font-display)] leading-tight">
                 Company Information
               </p>
@@ -82,7 +82,7 @@ export default function AboutContent() {
               Global Company Information
             </h1>
             <p className="mt-4 text-blue-100 text-base sm:text-lg leading-relaxed max-w-xl">
-              Altiora builds custom operations systems for businesses that have outgrown
+              BizOps builds custom operations systems for businesses that have outgrown
               spreadsheets but don&apos;t fit inside generic ERP. We work in agriculture,
               fisheries, fuel, manufacturing, and logistics across East Africa and beyond.
             </p>
@@ -90,12 +90,12 @@ export default function AboutContent() {
           {/* Right: geometric image */}
           <div className="relative w-full lg:w-[420px] h-[240px] shrink-0">
             <div
-              className="absolute inset-0 overflow-hidden rounded-2xl"
+              className="absolute inset-0 overflow-hidden "
               style={{ clipPath: "polygon(8% 0%, 100% 0%, 92% 100%, 0% 100%)" }}
             >
               <Image
                 src="/promo/ops-shot-1.jpg"
-                alt="Altiora operations"
+                alt="BizOps operations"
                 fill
                 className="object-cover"
                 sizes="420px"
@@ -120,7 +120,7 @@ export default function AboutContent() {
               Operations software, built from the ground up.
             </h2>
             <p className="mt-4 text-base text-gray-500 leading-relaxed">
-              Altiora is a software engineering company that builds custom digital operations systems
+              BizOps is a software engineering company that builds custom digital operations systems
               for businesses in sectors that mainstream ERP vendors ignore. We don&apos;t sell licences.
               We don&apos;t resell modules. We sit with your team, map how data moves through your
               business, and build a system around it — in your vocabulary, on your devices, in your timezone.
@@ -163,7 +163,7 @@ export default function AboutContent() {
                 Born from a frustration with generic software.
               </h2>
               <p className="mt-4 text-base text-gray-500 leading-relaxed">
-                Altiora started when our founder watched a farming operation in Rwanda spend every
+                BizOps started when our founder watched a farming operation in Rwanda spend every
                 Sunday night rebuilding the same weekly report — by hand, from WhatsApp screenshots and
                 paper tallies. The data existed. It just lived in 12 different places, in 12 different formats.
               </p>
@@ -178,10 +178,10 @@ export default function AboutContent() {
                 built precisely for them.
               </p>
             </div>
-            <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-gray-100">
+            <div className="relative aspect-[4/3]  overflow-hidden bg-gray-100">
               <Image
                 src="/promo/karakuta-main.jpeg"
-                alt="Early Altiora deployment"
+                alt="Early BizOps deployment"
                 fill
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -237,7 +237,7 @@ export default function AboutContent() {
             ].map((item) => (
               <div
                 key={item.title}
-                className="bg-white border border-gray-200/80 rounded-2xl p-6 hover:border-gray-300 hover:shadow-sm transition-all"
+                className="bg-white border border-gray-200/80  p-6 hover:border-gray-300 hover:shadow-sm transition-all"
               >
                 <h3 className="text-sm font-semibold text-gray-900 font-[family-name:var(--font-display)]">
                   {item.title}
@@ -310,7 +310,7 @@ export default function AboutContent() {
             </h2>
             <p className="mt-4 text-base text-gray-500 leading-relaxed">
               We&apos;re a small, focused team of software engineers, product designers, and
-              operations consultants. Everyone at Altiora has spent time on a client site —
+              operations consultants. Everyone at BizOps has spent time on a client site —
               walking packhouse floors, riding fuel trucks, sitting in board meetings. We build
               for operators because we&apos;ve stood next to them.
             </p>
@@ -351,13 +351,13 @@ export default function AboutContent() {
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <a
               href="/book"
-              className="inline-flex items-center px-5 py-2.5 text-sm font-semibold text-white bg-gray-900 hover:bg-gray-800 rounded-[10px] transition-colors"
+              className="inline-flex items-center px-5 py-2.5 text-sm font-semibold text-white bg-gray-900 hover:bg-gray-800  transition-colors"
             >
               Book a discovery call →
             </a>
             <a
-              href="mailto:hello@altiora.io"
-              className="inline-flex items-center px-5 py-2.5 text-sm font-semibold text-gray-900 bg-white border border-gray-200 hover:border-gray-300 rounded-[10px] transition-colors"
+              href="mailto:hello@bizops.io"
+              className="inline-flex items-center px-5 py-2.5 text-sm font-semibold text-gray-900 bg-white border border-gray-200 hover:border-gray-300  transition-colors"
             >
               Email us
             </a>

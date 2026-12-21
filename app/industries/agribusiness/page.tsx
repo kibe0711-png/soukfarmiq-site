@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import IndustryPageNav from "@/components/IndustryPageNav";
 
 export const metadata = {
-  title: "Agribusiness — Altiora",
+  title: "Agribusiness — BizOps",
   description:
     "Custom-built operations systems for agribusiness: farm management, packhouse intake, harvest tracking, labour costing, and automated reporting.",
 };
@@ -38,13 +38,13 @@ export default function AgribusinessPage() {
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
                 href="/book"
-                className="inline-flex items-center px-5 py-2.5 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-[10px] transition-colors"
+                className="inline-flex items-center px-5 py-2.5 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700  transition-colors"
               >
                 Request a demo
               </Link>
               <a
                 href="#solutions"
-                className="inline-flex items-center px-5 py-2.5 text-sm font-semibold text-gray-900 bg-white border border-gray-200 hover:border-gray-300 rounded-[10px] transition-colors"
+                className="inline-flex items-center px-5 py-2.5 text-sm font-semibold text-gray-900 bg-white border border-gray-200 hover:border-gray-300  transition-colors"
               >
                 Explore agribusiness solutions
               </a>
@@ -53,7 +53,7 @@ export default function AgribusinessPage() {
 
           {/* Right: tilted image card */}
           <div className="relative w-full lg:w-[460px] shrink-0">
-            <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl shadow-emerald-900/10 rotate-1 hover:rotate-0 transition-transform duration-500">
+            <div className="relative aspect-[4/3]  overflow-hidden shadow-2xl shadow-emerald-900/10 rotate-1 hover:rotate-0 transition-transform duration-500">
               <Image
                 src="/promo/tractor.jpeg"
                 alt="Aerial view of farmland"
@@ -76,14 +76,14 @@ export default function AgribusinessPage() {
             </h2>
             <p className="mt-4 text-base text-gray-500 leading-relaxed">
               From nursery to export container, every kilogram passes through dozens of hands and
-              decisions. Altiora connects the entire chain into one live system — so you see margin
+              decisions. BizOps connects the entire chain into one live system — so you see margin
               per kg the day after you ship, not the week after your accountant finishes.
             </p>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
             {/* Left: value chain image */}
-            <div className="relative aspect-[16/10] rounded-2xl overflow-hidden bg-gray-100">
+            <div className="relative aspect-[16/10]  overflow-hidden bg-gray-100">
               <Image
                 src="/promo/value-chain.jpg"
                 alt="Agricultural value chain operations"
@@ -201,7 +201,7 @@ export default function AgribusinessPage() {
             ].map((mod) => (
               <div
                 key={mod.title}
-                className="bg-white border border-gray-200/80 rounded-2xl p-6 hover:border-gray-300 hover:shadow-sm transition-all"
+                className="bg-white border border-gray-200/80  p-6 hover:border-gray-300 hover:shadow-sm transition-all"
               >
                 <span className="text-2xl">{mod.icon}</span>
                 <h3 className="mt-3 text-sm font-semibold text-gray-900 font-[family-name:var(--font-display)]">
@@ -222,13 +222,13 @@ export default function AgribusinessPage() {
               Customer stories
             </p>
             <h2 className="text-2xl sm:text-3xl font-semibold text-gray-900 tracking-tight font-[family-name:var(--font-display)]">
-              See how agribusinesses run on Altiora.
+              See how agribusinesses run on BizOps.
             </h2>
           </div>
 
           {/* Karakuta case study */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
-            <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-gray-100">
+            <div className="relative aspect-[4/3]  overflow-hidden bg-gray-100">
               <Image
                 src="/promo/karakuta-main.jpeg"
                 alt="Karakuta Fresh Produce harvest operations"
@@ -238,20 +238,20 @@ export default function AgribusinessPage() {
               />
             </div>
             <div>
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-emerald-50 border border-emerald-100 mb-4">
+              <div className="inline-flex items-center gap-2 px-3 py-1  bg-emerald-50 border border-emerald-100 mb-4">
                 <span className="text-xs font-semibold text-emerald-700">Case study</span>
               </div>
               <h3 className="text-xl font-semibold text-gray-900 font-[family-name:var(--font-display)]">
                 Karakuta Fresh Produce
               </h3>
               <p className="mt-1 text-sm text-gray-500">
-                Multi-farm export operation · Rwanda → UK · Managed by Souk
+                Multi-farm export operation · Rwanda → UK
               </p>
               <p className="mt-4 text-sm text-gray-600 leading-relaxed">
-                Souk runs farms in Mulindi, Musha, Gatsibo, and Imigongo under the Karakuta brand,
-                exporting fresh chilli, beans, and green-leaf crops to MWW, Wealmoor, and Fresh4u
-                in the UK. Altiora built FarmIQ for them: every intake at the packhouse, every grade
-                and reject at the sorting bench, every export sale and freight cost flows through one system.
+                Karakuta runs farms in Mulindi, Musha, Gatsibo, and Imigongo and exports fresh chilli,
+                beans, and green-leaf crops to MWW, Wealmoor, and Fresh4u in the UK. BizOps built
+                FarmIQ for them: every intake at the packhouse, every grade and reject at the sorting
+                bench, every export sale and freight cost flows through one system.
               </p>
               <blockquote className="mt-5 border-l-2 border-gray-300 pl-4">
                 <p className="text-sm text-gray-900 italic">
@@ -277,7 +277,7 @@ export default function AgribusinessPage() {
       {/* ─── BOTTOM CTA ─── */}
       <section className="py-16 sm:py-24 bg-gray-50/70">
         <div className="max-w-6xl mx-auto px-6">
-          <div className="relative overflow-hidden rounded-[20px] bg-gray-900 px-8 py-14 sm:px-14 sm:py-16 text-center">
+          <div className="relative overflow-hidden  bg-gray-900 px-8 py-14 sm:px-14 sm:py-16 text-center">
             <h2 className="text-2xl sm:text-3xl font-semibold text-white tracking-tight font-[family-name:var(--font-display)]">
               Ready to digitise your agribusiness?
             </h2>
@@ -288,15 +288,15 @@ export default function AgribusinessPage() {
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <Link
                 href="/book"
-                className="inline-flex items-center px-5 py-2.5 text-sm font-semibold text-gray-900 bg-white hover:bg-gray-100 rounded-[10px] transition-all"
+                className="inline-flex items-center px-5 py-2.5 text-sm font-semibold text-gray-900 bg-white hover:bg-gray-100  transition-all"
               >
                 Book a discovery call →
               </Link>
               <a
-                href="https://wa.me/447522196521?text=Hi%20Altiora%2C%20I%27d%20like%20to%20discuss%20an%20agribusiness%20system."
+                href="https://wa.me/447522196521?text=Hi%20BizOps%2C%20I%27d%20like%20to%20discuss%20an%20agribusiness%20system."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center px-5 py-2.5 text-sm font-semibold text-white border border-white/20 hover:border-white/40 hover:bg-white/5 rounded-[10px] transition-colors"
+                className="inline-flex items-center px-5 py-2.5 text-sm font-semibold text-white border border-white/20 hover:border-white/40 hover:bg-white/5  transition-colors"
               >
                 Or WhatsApp us
               </a>

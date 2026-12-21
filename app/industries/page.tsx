@@ -1,15 +1,15 @@
 import NavBar from "@/components/NavBar";
-import IndustryGrid from "@/components/IndustryGrid";
+import ServicesGrid from "@/components/IndustryGrid";
 import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
 
 export const metadata = {
-  title: "Industries — where Altiora digitises operations",
+  title: "Services — BizOps",
   description:
-    "Agriculture, fisheries, fuel, processing, manufacturing, logistics. Same method, different vocabulary.",
+    "Agribusiness, agroprocessing, HR & workforce management, industrial manufacturing. Built around the way you operate.",
 };
 
-export default function IndustriesPage() {
+export default function ServicesPage() {
   return (
     <main className="min-h-screen bg-white">
       <NavBar />
@@ -17,20 +17,22 @@ export default function IndustriesPage() {
         <div className="max-w-6xl mx-auto px-6">
           <div className="max-w-3xl">
             <p className="text-sm font-medium text-blue-600 tracking-wide uppercase mb-3">
-              Industries
+              Services
             </p>
-          <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 tracking-tight">
-            Same method, different vocabulary.
-          </h1>
+            <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 tracking-tight">
+              Built around the way you operate.
+            </h1>
             <p className="mt-5 text-lg text-gray-500 leading-relaxed">
-              Altiora is one company that builds operations systems for sectors generic ERPs
-              ignore. FarmIQ is our agri product. The others are on request — we&apos;ve scoped
-              them, we haven&apos;t shipped them all yet.
+              Every system we ship is scoped for your workflows, your vocabulary,
+              your reporting cadence. We don&apos;t sell modules — we build the
+              system your operation actually needs.
             </p>
           </div>
         </div>
       </section>
-      <IndustryGrid bare />
+      <div className="max-w-6xl mx-auto px-6">
+        <ServicesGrid bare />
+      </div>
       <div className="h-16" />
       <CTA />
       <Footer />

@@ -4,7 +4,7 @@ import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
 
 export const metadata = {
-  title: "The Altiora method — how we digitise an ops business in 6–12 weeks",
+  title: "The BizOps method — how we digitise an ops business in 6–12 weeks",
   description:
     "Discovery, scoping, build, deploy. Working software every Friday, on your vocabulary, in your timezone.",
 };

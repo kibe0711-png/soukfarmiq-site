@@ -2,12 +2,12 @@ import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
 
 export const metadata = {
-  title: "Book a discovery call — Altiora",
+  title: "Book a discovery call — BizOps",
   description: "30 minutes, no slides. We'll ask about your operation and scope a build if it fits.",
 };
 
 const WA_LINK =
-  "https://wa.me/447522196521?text=Hi%20Altiora%2C%20I%27d%20like%20to%20book%20a%20discovery%20call.";
+  "https://wa.me/447522196521?text=Hi%20BizOps%2C%20I%27d%20like%20to%20book%20a%20discovery%20call.";
 
 export default function BookPage() {
   return (
@@ -27,7 +27,7 @@ export default function BookPage() {
           </p>
 
           {/* Calendar embed placeholder — wire up Cal.com or Calendly in Phase B */}
-          <div className="mt-10 border-2 border-dashed border-gray-200 rounded-3xl p-12 text-center bg-gray-50">
+          <div className="mt-10 border-2 border-dashed border-gray-200  p-12 text-center bg-gray-50">
             <p className="text-sm text-gray-500">
               The calendar embed lands here next. In the meantime, message us on WhatsApp and
               we&apos;ll find a time today.
